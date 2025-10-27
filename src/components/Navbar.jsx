@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import assets from '../assets/assets'
-import ThemeToggleBtn from './themeToggleBtn';
+import ThemeToggleBtn from './ThemeToggleBtn';
 
 const Navbar = ({theme, setTheme}) => {
 
@@ -37,3 +37,4 @@ const Navbar = ({theme, setTheme}) => {
 }
 
 export default Navbar
+
